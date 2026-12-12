@@ -37,6 +37,3 @@ Ben **Ahmed Faruk Topuz**, Ankara'da bilişim teknolojileri ve yazılım gelişt
 
 ---
 
-<div align="center">
-  <i>Tüm projelerime, makalelerime ve iletişim kanallarıma <a href="https://ahmedfaruktopuz.com">ahmedfaruktopuz.com</a> üzerinden ulaşabilirsiniz.</i>
-</div>
