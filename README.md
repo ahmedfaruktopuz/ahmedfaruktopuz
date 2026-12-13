@@ -1,8 +1,8 @@
 <div align="center">
 
-# Merhaba, ben Ahmed Faruk Topuz 
+# Ahmed Faruk Topuz 
 
-**Yazılım Geliştirici & Açık Kaynak İstihbaratı (OSINT) Araştırmacısı**
+**Yazılım Geliştirici & Bağımsız Açık Kaynak İstihbaratı (OSINT) Araştırmacısı**
 
 [![Medium](https://shields.io)](https://medium.com)
 
